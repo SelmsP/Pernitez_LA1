@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Rossel May Pernitez</title>
+    <style>
+      
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background-color: #34495e;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #1abc9c;
+        }
+        
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        section h2 {
+            color: #2c3e50;
+            border-bottom: 3px solid #1abc9c;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .about-content {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        article {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 1.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        article:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        article h3 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        
+        article p {
+            color: #666;
+        }
+        
+        .project-link {
+            display: inline-block;
+            margin-top: 1rem;
+            color: #1abc9c;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .contact-item span {
+            font-weight: 600;
+            color: #2c3e50;
+            min-width: 100px;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+        
+        footer h3 {
+            margin-bottom: 1rem;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .social-links a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border: 1px solid white;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: white;
+            color: #2c3e50;
+        }
+        
+        .copyright {
+            margin-top: 1.5rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+  
+    <header>
+        <h1>Rossel May Pernitez</h1>
+        <p>Web Developer | BSIT 2 | Weekend </p>
+    </header>
+
+   
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+   
+    <main>
+   
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hi! I’m Rosselmay Pernitez, a passionate and detail-oriented Software Developer with a strong interest in building functional, user-friendly, and efficient applications. I enjoy turning ideas into real-world solutions through code and continuously improving my skills by working on hands-on projects.</p>
+                    <br>
+                    <p>I have experience working with Java, Python, Laravel (PHP), MySQL, and front-end technologies like HTML, CSS, and JavaScript. I’m particularly interested in application development, system management, and problem-solving. I’m always eager to learn new technologies and take on challenges that help me grow as a developer.</p>
+                  
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <article>
+                    <h3>Student Records Management System (Java)</h3>
+                    <p>A desktop-based application built using Java Swing that allows users to add, update, delete, and manage student records efficiently.</p>
+                    <br>
+                    <p>Designed to simplify record management for schools and improve data accuracy.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </article>
+                
+                <article>
+                    <h3>Online Food Ordering System (Laravel)</h3>
+                    <p>A web-based application developed using Laravel that allows users to browse food items and place orders online.</p>
+                    <br>
+                    <p>Built to practice full-stack web development and understand real-world ordering systems.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </article>
+                
+                <article>
+                    <h3>Movie Browsing & Favorites Website (Python)</h3>
+                    <p>A desktop application built using Python (Tkinter) that allows users to browse movies, view details, and save their favorite films.</p>
+                    <br>
+                    <p>Developed to practice API integration, GUI design, and data persistence while creating an interactive user experience.</p>
+                    <a href="#" class="project-link">View Project →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>Email:</span>
+                    <a href="rosselmayp@gmail.com">rosselmayp@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <span>Phone:</span>
+                    <span>+6390 123 4567</span>
+                </div>
+                <div class="contact-item">
+                    <span>Location:</span>
+                    <span>Maco, Philippines</span>
+                </div>
+                <div class="contact-item">
+                    <span>Website:</span>
+                    <a href="#">www.rosselmayportfolio.com</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+  
+    <footer>
+        <h3>Find Me @</h3>
+        <div class="social-links">
+           
+            <a href="https://github.com/SelmsP" target="_blank">GitHub</a>
+            <a href="https://www.facebook.com/login/" target="_blank">Facebook</a>
+            <a href="https://instagram.com/" target="_blank">Instagram</a>
+        </div>
+        <p class="copyright">&copy; 2026 Rossel May. All rights reserved.</p>
+    </footer>
+</body>
+</html>
